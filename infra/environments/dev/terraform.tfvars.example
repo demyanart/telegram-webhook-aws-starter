@@ -1,0 +1,10 @@
+# Required — seeded into Secrets Manager on the first `terraform apply`.
+# After that, rotate values in the AWS console; Terraform ignores future changes.
+tg_token          = "REPLACE_WITH_BOT_TOKEN_FROM_BOTFATHER"
+tg_webhook_secret = "REPLACE_WITH_RANDOM_OPAQUE_STRING" # openssl rand -hex 32
+
+# Optional overrides (defaults shown):
+# aws_region            = "eu-central-1"
+# environment           = "dev"
+# ecr_webhook_repo_name = "telegram-bot-webhook-lambda"
+# webhook_lambda_name   = "telegram-bot-webhook"
